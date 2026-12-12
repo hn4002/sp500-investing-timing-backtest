@@ -1,0 +1,7 @@
+VFINX | 1995–2024 | $500/month | $180,000 contributed per investor
+Investor    Ending balance      vs. Alice   Purchases   Ending cash
+Felix           $1,114,240       +$32,002         360            $0
+Alice           $1,082,238             $0         360            $0
+Daniel          $1,060,327       -$21,912         239        $2,000
+Oliver          $1,049,104       -$33,134         360            $0
+Ryan            $1,048,453       -$33,785          46        $7,000
